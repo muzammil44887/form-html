@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="index.html">1st</a>
+<a href="2nd.html">2nd</a>
+<a href="3th.html">3th</a>
+<a href="4.html">4th</a>
+<a href="5.html">5th</a>
+    <form>
+        <table>
+            <!-- Main Title Header -->
+            <tr>
+                <td></td>
+                <td class="header-text">Registration</td>
+            </tr>
+            
+            <!-- Name Input -->
+            <tr>
+                <td class="label-cell"><label for="name">Name :</label></td>
+                <td><input type="text" id="name" name="name"></td>
+            </tr>
+            
+            <!-- Password Input -->
+            <tr>
+                <td class="label-cell"><label for="password">Password :</label></td>
+                <td><input type="password" id="password" name="password"></td>
+            </tr>
+            
+            <!-- E-Mail Input -->
+            <tr>
+                <td class="label-cell"><label for="email">E-Mail :</label></td>
+                <td><input type="text" id="email" name="email"></td>
+            </tr>
+            
+            <!-- Phone No Input -->
+            <tr>
+                <td class="label-cell"><label for="phone">Phone No :</label></td>
+                <td><input type="text" id="phone" name="phone"></td>
+            </tr>
+            
+            <!-- Sex Radio Choices -->
+            <tr>
+                <td class="label-cell">Sex :</td>
+                <td>
+                    <label class="inline-label"><input type="radio" name="sex" value="male"> Male</label>
+                    <label class="inline-label"><input type="radio" name="sex" value="female"> Female</label>
+                </td>
+            </tr>
+            
+            <!-- D.O.B Dropdowns -->
+            <tr>
+                <td class="label-cell">D.O.B:</td>
+                <td>
+                    <select name="day">
+                        <option value="1">1</option>
+                    </select>
+                    <select name="month">
+                        <option value="1">1</option>
+                    </select>
+                    <select name="year">
+                        <option value="1990">1990</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <!-- Languages Known Checkboxes -->
+            <tr>
+                <td class="label-cell">Languages Known :</td>
+                <td>
+                    <label class="inline-label"><input type="checkbox" name="language" value="telugu"> Telugu</label>
+                    <label class="inline-label"><input type="checkbox" name="language" value="english"> English</label>
+                    <label class="inline-label"><input type="checkbox" name="language" value="tamil"> Tamil</label>
+                    <label class="inline-label"><input type="checkbox" name="language" value="hindi"> Hindi</label>
+                </td>
+            </tr>
+            
+            <!-- Address Textarea -->
+            <tr>
+                <td class="label-cell" style="vertical-align: top; padding-top: 6px;"><label for="address">Address :</label></td>
+                <td>
+                    <textarea id="address" name="address"></textarea>
+                    
+                    <!-- Action Buttons aligned beneath the textarea -->
+                    <div class="button-container">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>

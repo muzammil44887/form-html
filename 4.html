@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Details</title>
+</head>
+<body>
+<a href="index.html">1st</a>
+<a href="2nd.html">2nd</a>
+<a href="3th.html">3th</a>
+<a href="4.html">4th</a>
+<a href="5.html">5th</a>
+    <form>
+        <!-- fieldset creates the border box around the form elements -->
+        <fieldset style="width: 400px; padding: 15px;">
+            <!-- legend provides the text title on the border -->
+            <legend>Employee Details</legend>
+            
+            <p>
+                <label for="first-name">First name: </label>
+                <input type="text" id="first-name" name="firstName">
+            </p>
+            
+            <p>
+                <label for="last-name">Last name: </label>
+                <input type="text" id="last-name" name="lastName">
+            </p>
+            
+            <p>
+                <!-- radio buttons use the same 'name' so only one can be selected -->
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+            
+            <p>
+                <label for="emp-id">Employee ID: </label>
+                <input type="text" id="emp-id" name="employeeId">
+            </p>
+            
+            <p>
+                <label for="designation">Designation: </label>
+                <input type="text" id="designation" name="designation">
+            </p>
+            
+            <p>
+                <label for="phone">Phone Number: </label>
+                <input type="tel" id="phone" name="phoneNumber">
+            </p>
+            
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+        </fieldset>
+    </form>
+
+</body>
+</html>
